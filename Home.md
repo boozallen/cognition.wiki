@@ -4,5 +4,5 @@ The Cognition<sup>TM</sup> platform is an integrated open source technology stac
 
 ######To get started, please select one of the options below:
 
-* [Getting Started: Downloading and Using the Cognition<sup>TM</sup> Virtual Machine](https://github.com/booz-allen-hamilton/Cognition/wiki/Getting-Started---Downloading-and-Using-the-Cognition-Virtual-Machine)
-* [Deploying Cognition<sup>TM</sup> to AWS](https://github.com/booz-allen-hamilton/Cognition/wiki/Deploying-Cognition-to-AWS)
+* [Getting Started: Downloading and Using the Cognition<sup>TM</sup> Virtual Machine](https://github.com/boozallen/cognition/wiki/Getting-Started:-Downloading-and-Using-the-Cognition-Virtual-Machine)
+* Deploying Cognition<sup>TM</sup> to AWS- COMING SOON!
